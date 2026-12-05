@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 현재 상태
 
-수업 수강생용 방명록 웹앱이다. STEPS.md 2단계(기능)까지 끝났다. `index.html`은 Supabase에 연결되어 읽기·쓰기가 동작하고, 디자인은 아직 하지 않았다. `public.guestbook` 테이블과 권한은 마이그레이션 `create_guestbook`으로 적용했다. 문서와 대화는 한국어로 한다.
+수업 수강생용 방명록 웹앱이다. STEPS.md 3단계(디자인)까지 끝났다. 남은 것은 4단계(점검)다. `public.guestbook` 테이블과 권한은 마이그레이션 `create_guestbook`으로 적용했다. 문서와 대화는 한국어로 한다.
 
 - [PRD.md](PRD.md): 요구사항, 데이터 구조, 권한, 완료 기준의 기준 문서
 - [STEPS.md](STEPS.md): 뼈대 → 기능 → 디자인 → 점검 4단계. 한 단계의 "확인"을 모두 통과한 뒤 다음 단계로 넘어가고, 끝낸 항목은 체크한다.
