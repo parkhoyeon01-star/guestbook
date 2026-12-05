@@ -5,13 +5,13 @@
 ## 1단계: 뼈대
 화면의 틀과 DB를 준비한다.
 
-- [ ] `index.html` 만들기: 제목, 이름 입력칸, 한마디 입력칸, [남기기] 버튼, 목록 자리
-- [ ] Supabase 커넥터로 `guestbook` 테이블 만들기 (PRD 4장의 열과 CHECK 제약)
-- [ ] RLS 켜기, 기본 권한 회수, 읽기·쓰기 GRANT와 정책 만들기 (PRD 5장)
+- [x] `index.html` 만들기: 제목, 이름 입력칸, 한마디 입력칸, [남기기] 버튼, 목록 자리
+- [x] Supabase 커넥터로 `guestbook` 테이블 만들기 (PRD 4장의 열과 CHECK 제약)
+- [x] RLS 켜기, 기본 권한 회수, 읽기·쓰기 GRANT와 정책 만들기 (PRD 5장)
 
 확인
-- [ ] 브라우저에서 `index.html`을 열면 입력 폼과 빈 목록 자리가 보인다.
-- [ ] Supabase에 `guestbook` 테이블이 있고 RLS가 켜져 있다.
+- [x] 브라우저에서 `index.html`을 열면 입력 폼과 빈 목록 자리가 보인다.
+- [x] Supabase에 `guestbook` 테이블이 있고 RLS가 켜져 있다.
 
 ## 2단계: 기능
 쓰고 읽는 동작을 연결한다.

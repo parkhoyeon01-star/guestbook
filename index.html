@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>방명록</title>
+</head>
+<body>
+  <main>
+    <h1>방명록</h1>
+
+    <form id="guestbook-form">
+      <p>
+        <label for="name">이름</label><br>
+        <input id="name" type="text" maxlength="20" autocomplete="nickname">
+      </p>
+      <p>
+        <label for="message">한마디</label><br>
+        <textarea id="message" rows="3" maxlength="200"></textarea>
+      </p>
+      <button id="submit" type="submit">남기기</button>
+      <p id="notice" role="status"></p>
+    </form>
+
+    <section aria-labelledby="list-title">
+      <h2 id="list-title">남긴 글</h2>
+      <ul id="list"></ul>
+    </section>
+  </main>
+</body>
+</html>
